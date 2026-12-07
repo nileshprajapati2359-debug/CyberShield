@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Awareness | CyberShield</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">🛡️ CyberShield</div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tools.html">Security Tools</a></li>
+                <li><a href="awareness.html">Awareness</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="page-heading">
+        <h1>Cyber Awareness</h1>
+        <p>Learn how to protect yourself in the digital world.</p>
+    </section>
+
+    <!-- Awareness Cards -->
+    <section class="awareness-container">
+
+        <div class="awareness-card">
+            <div class="feature-icon">🎣</div>
+            <h2>1. Phishing Awareness</h2>
+            <p>
+                Phishing is a type of online scam where attackers
+                use fake emails, messages or websites to trick people.
+            </p>
+            <ul>
+                <li>Check the sender carefully.</li>
+                <li>Avoid unknown links.</li>
+                <li>Never share personal information.</li>
+            </ul>
+        </div>
+
+        <div class="awareness-card">
+            <div class="feature-icon">🔐</div>
+            <h2>2. Password Safety</h2>
+            <p>
+                Strong passwords help protect your online accounts
+                from unauthorized access.
+            </p>
+            <ul>
+                <li>Use long and unique passwords.</li>
+                <li>Avoid using your name or birthday.</li>
+                <li>Do not reuse the same password everywhere.</li>
+            </ul>
+        </div>
+
+        <div class="awareness-card">
+            <div class="feature-icon">📱</div>
+            <h2>3. OTP Safety</h2>
+            <p>
+                OTP is a One-Time Password used to verify
+                your identity during online transactions.
+            </p>
+            <ul>
+                <li>Never share your OTP with anyone.</li>
+                <li>Do not trust unknown callers.</li>
+                <li>Contact your bank through official channels.</li>
+            </ul>
+        </div>
+
+        <div class="awareness-card">
+            <div class="feature-icon">🌐</div>
+            <h2>4. Safe Browsing</h2>
+            <p>
+                Safe browsing habits help you avoid suspicious
+                websites and online threats.
+            </p>
+            <ul>
+                <li>Use trusted websites.</li>
+                <li>Keep your browser updated.</li>
+                <li>Avoid downloading unknown files.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <!-- Cyber Safety Tips -->
+    <section class="safety-section">
+        <h2>Top 5 Cyber Safety Rules</h2>
+
+        <div class="tips-list">
+            <p>✅ Never share your passwords or OTP.</p>
+            <p>✅ Think before clicking unknown links.</p>
+            <p>✅ Use strong and unique passwords.</p>
+            <p>✅ Keep your apps and devices updated.</p>
+            <p>✅ Report suspicious online activity.</p>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section class="quiz-section">
+        <h2>Test Your Cyber Knowledge</h2>
+        <p>Choose the correct answer.</p>
+
+        <div class="quiz-card">
+            <h3>Question 1: Should you share your OTP with a stranger?</h3>
+
+            <label>
+                <input type="radio" name="q1" value="wrong">
+                Yes
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="correct">
+                No
+            </label>
+
+            <h3>Question 2: What should you do with an unknown link?</h3>
+
+            <label>
+                <input type="radio" name="q2" value="wrong">
+                Click immediately
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="correct">
+                Check it carefully first
+            </label>
+
+            <h3>Question 3: Which password is better?</h3>
+
+            <label>
+                <input type="radio" name="q3" value="wrong">
+                123456
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="correct">
+                A long, unique password
+            </label>
+
+            <br><br>
+
+            <button onclick="checkQuiz()">Submit Quiz</button>
+
+            <div id="quizResult" class="result"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 CyberShield | Cyber Security Awareness Project</p>
+        <p>Educational Project | Stay Safe Online</p>
+    </footer>
+
+</body>
+</html>

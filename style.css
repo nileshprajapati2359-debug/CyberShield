@@ -1,0 +1,811 @@
+
+/* =================================
+   CYBERSHIELD - MODERN DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #050b18;
+    color: #f1f5f9;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* NAVBAR */
+
+header {
+    background: rgba(8, 18, 36, 0.96);
+    border-bottom: 1px solid #183c5c;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: 800;
+    color: #38bdf8;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+}
+
+.nav-links a {
+    color: #dbeafe;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38bdf8;
+}
+
+/* HOME HERO */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 70px 20px;
+    background:
+        radial-gradient(ellipse at top, #123b65 0%, transparent 65%),
+        linear-gradient(135deg, #071426, #050b18);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.tagline {
+    color: #38bdf8;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: #38bdf8;
+    text-shadow: 0 0 25px #0284c7;
+}
+
+.hero-content > p:not(.tagline) {
+    color: #b7c9dc;
+    font-size: 18px;
+    margin-bottom: 32px;
+}
+
+/* BUTTONS */
+
+.btn,
+button {
+    display: inline-block;
+    padding: 13px 27px;
+    background: linear-gradient(135deg, #0284c7, #2563eb);
+    color: white;
+    border: 1px solid #38bdf8;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.15);
+}
+
+.btn:hover,
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.5);
+}
+
+.secondary {
+    background: transparent;
+    margin-left: 10px;
+}
+
+/* FEATURES */
+
+.features {
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.features h2,
+.safety-section h2,
+.quiz-section h2 {
+    font-size: 34px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #94a3b8;
+    margin-bottom: 40px;
+}
+
+.feature-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card,
+.tool-card,
+.awareness-card {
+    background: linear-gradient(145deg, #10243b, #0a192c);
+    border: 1px solid #1e4567;
+    border-radius: 16px;
+    padding: 30px;
+    transition: 0.35s;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+.feature-card:hover,
+.tool-card:hover,
+.awareness-card:hover {
+    transform: translateY(-8px);
+    border-color: #38bdf8;
+    box-shadow: 0 0 25px rgba(14, 165, 233, 0.2);
+}
+
+.feature-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.feature-card h3,
+.tool-card h2,
+.awareness-card h2 {
+    color: #38bdf8;
+    margin-bottom: 14px;
+}
+
+.feature-card p,
+.tool-card p,
+.awareness-card p {
+    color: #b7c9dc;
+    margin-bottom: 18px;
+}
+
+.feature-card a {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+/* PAGE HEADING */
+
+.page-heading {
+    text-align: center;
+    padding: 75px 20px;
+    background:
+        radial-gradient(ellipse at top, #123b65, transparent 70%),
+        #071426;
+}
+
+.page-heading h1 {
+    color: #38bdf8;
+    font-size: 43px;
+    margin-bottom: 12px;
+}
+
+.page-heading p {
+    color: #cbd5e1;
+    font-size: 17px;
+}
+
+/* TOOLS */
+
+.tools-container {
+    max-width: 1050px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.tool-card {
+    text-align: center;
+}
+
+.tool-card input {
+    width: 100%;
+    padding: 14px;
+    margin: 14px 0;
+    background: #050e1d;
+    color: white;
+    border: 1px solid #315675;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+}
+
+.tool-card input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 12px rgba(56, 189, 248, 0.2);
+}
+
+.result {
+    margin-top: 20px;
+    padding: 14px;
+    background: #0c2945;
+    color: #bae6fd;
+    border: 1px solid #1e5a7e;
+    border-radius: 8px;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.small-note {
+    color: #94a3b8 !important;
+    font-size: 12px;
+}
+
+/* AWARENESS */
+
+.awareness-container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.awareness-card {
+    text-align: left;
+}
+
+.awareness-card ul {
+    padding-left: 22px;
+    color: #cbd5e1;
+}
+
+.awareness-card li {
+    margin: 9px 0;
+}
+
+/* SAFETY SECTION */
+
+.safety-section {
+    background: linear-gradient(135deg, #0c2742, #0b1c32);
+    text-align: center;
+    padding: 65px 20px;
+    margin-top: 40px;
+    border-top: 1px solid #1e4567;
+    border-bottom: 1px solid #1e4567;
+}
+
+.safety-section p {
+    color: #cbd5e1;
+    margin: 18px 0 28px;
+}
+
+.tips-list {
+    max-width: 550px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.tips-list p {
+    margin: 12px 0;
+}
+
+/* QUIZ */
+
+.quiz-section {
+    max-width: 850px;
+    margin: 65px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.quiz-card {
+    background: #10243b;
+    border: 1px solid #234665;
+    border-radius: 16px;
+    padding: 30px;
+    margin-top: 25px;
+    text-align: left;
+}
+
+.quiz-card h3 {
+    color: #38bdf8;
+    margin: 22px 0 12px;
+}
+
+.quiz-card label {
+    display: block;
+    color: #cbd5e1;
+    margin: 12px 0;
+    cursor: pointer;
+}
+
+.quiz-card input {
+    margin-right: 9px;
+    accent-color: #38bdf8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #020814;
+    text-align: center;
+    padding: 30px 15px;
+    color: #94a3b8;
+    border-top: 1px solid #183c5c;
+    font-size: 14px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+/* MOBILE DESIGN */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .feature-container,
+    .tools-container,
+    .awareness-container {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .features h2,
+    .safety-section h2,
+    .quiz-section h2 {
+        font-size: 27px;
+    }
+}
+
+/* ===== EXTRA CYBER ANIMATIONS ===== */
+
+/* Animated Hero Background */
+.hero {
+    background-size: 200% 200%;
+    animation: gradientMove 8s ease infinite;
+}
+
+@keyframes gradientMove {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Glowing Logo */
+.logo {
+    text-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+}
+
+/* Card Glow */
+.feature-card,
+.tool-card,
+.awareness-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.feature-card:hover,
+.tool-card:hover,
+.awareness-card:hover {
+    box-shadow:
+        0 0 12px rgba(56, 189, 248, 0.3),
+        0 0 30px rgba(14, 165, 233, 0.15);
+}
+
+/* Animated Hero Heading */
+.hero h1 {
+    animation: fadeUp 1s ease;
+}
+
+.hero-content > p {
+    animation: fadeUp 1.4s ease;
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Button Glow */
+.btn:hover,
+button:hover {
+    box-shadow: 0 0 22px #0284c7;
+}
+
+/* Smooth Card Animation */
+.feature-card,
+.tool-card,
+.awareness-card {
+    animation: cardAppear 0.8s ease;
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* CYBERSHIELD VIDEO BACKGROUND */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: #020814;
+}
+
+.hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(2, 8, 20, 0.58);
+    z-index: -1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* GLOWING CYBER NAVBAR */
+
+.navbar {
+    border-bottom: 1px solid rgba(0, 195, 255, 0.25);
+    box-shadow: 0 5px 20px rgba(0, 195, 255, 0.12);
+}
+
+.navbar a {
+    transition: 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #00eaff;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* ANIMATED HERO HEADING */
+
+.hero h1 {
+    animation: cyberHeading 1.5s ease-out;
+    text-shadow: 0 0 12px rgba(0, 234, 255, 0.5);
+}
+
+@keyframes cyberHeading {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* GLASSMORPHISM CARDS */
+
+.card {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(0, 234, 255, 0.25);
+    transition: all 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00eaff;
+    box-shadow: 0 10px 30px rgba(0, 234, 255, 0.2);
+}
+
+/* FLOATING PARTICLES */
+
+.particles {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.5;
+    background-image:
+        radial-gradient(2px 2px at 20% 30%, #00eaff 50%, transparent 100%),
+        radial-gradient(2px 2px at 70% 60%, #00eaff 50%, transparent 100%),
+        radial-gradient(2px 2px at 40% 80%, #ffffff 50%, transparent 100%),
+        radial-gradient(2px 2px at 85% 20%, #00eaff 50%, transparent 100%);
+    background-size: 250px 250px;
+    animation: particleMove 12s linear infinite;
+}
+
+@keyframes particleMove {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 250px 250px;
+    }
+}
+
+/* CYBER BUTTON ANIMATION */
+
+.btn {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 234, 255, 0.5);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* CYBERSHIELD TOOLS PAGE DESIGN */
+
+.page-heading {
+    text-align: center;
+    padding: 80px 20px 45px;
+    position: relative;
+}
+
+.page-heading h1 {
+    font-size: 42px;
+    color: #00eaff;
+    text-shadow: 0 0 15px rgba(0, 234, 255, 0.5);
+    animation: cyberHeading 1.2s ease;
+}
+
+.page-heading p {
+    color: #c5d5e5;
+    margin-top: 12px;
+}
+
+.hero-line {
+    width: 100px;
+    height: 3px;
+    background: #00eaff;
+    margin: 22px auto;
+    box-shadow: 0 0 15px #00eaff;
+    border-radius: 10px;
+}
+
+.tools-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    padding: 40px 20px 70px;
+}
+
+.tool-card {
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    text-align: center;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(0, 234, 255, 0.25);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 20px rgba(0, 234, 255, 0.08);
+    transition: 0.4s ease;
+}
+
+.tool-card:hover {
+    transform: translateY(-10px);
+    border-color: #00eaff;
+    box-shadow: 0 10px 35px rgba(0, 234, 255, 0.2);
+}
+
+.tool-card h2 {
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+.tool-card p {
+    color: #bdcddd;
+    line-height: 1.7;
+}
+
+.tool-label {
+    display: inline-block;
+    color: #00eaff;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+.tool-card input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    margin: 20px 0 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(0, 234, 255, 0.4);
+    background: rgba(0, 0, 0, 0.35);
+    color: white;
+    outline: none;
+}
+
+.tool-card input:focus {
+    border-color: #00eaff;
+    box-shadow: 0 0 12px rgba(0, 234, 255, 0.3);
+}
+
+.tool-card button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #007bff, #00d9ff);
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.tool-card button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 20px rgba(0, 234, 255, 0.5);
+}
+
+.tool-card .result {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 10px;
+    color: #ffffff;
+    overflow-wrap: anywhere;
+}
+
+.tool-card .small-note {
+    font-size: 12px;
+    margin-top: 15px;
+    color: #8fa9bd;
+}
+
+@media (max-width: 600px) {
+    .page-heading h1 {
+        font-size: 30px;
+    }
+
+    .tool-card {
+        padding: 25px 20px;
+    }
+}
+
+/* CYBER THREATS SECTION */
+
+.threat-section {
+    padding: 80px 6%;
+    text-align: center;
+    background: rgba(0, 20, 40, 0.65);
+}
+
+.threat-section h2 {
+    color: #00eaff;
+    font-size: 36px;
+    margin-bottom: 15px;
+    text-shadow: 0 0 15px rgba(0, 234, 255, 0.4);
+}
+
+.section-subtitle {
+    color: #c5d5e5;
+    margin-bottom: 45px;
+}
+
+.threat-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.threat-card {
+    padding: 30px 22px;
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(0, 234, 255, 0.25);
+    transition: 0.4s ease;
+}
+
+.threat-card:hover {
+    transform: translateY(-10px);
+    border-color: #00eaff;
+    box-shadow: 0 0 25px rgba(0, 234, 255, 0.2);
+}
+
+.threat-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.threat-card h3 {
+    color: #00eaff;
+    margin-bottom: 12px;
+}
+
+.threat-card p {
+    color: #c5d5e5;
+    line-height: 1.7;
+}

@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Tools | CyberShield</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="particles"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">🛡️ CyberShield</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="tools.html">Security Tools</a></li>
+                <li><a href="awareness.html">Awareness</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="page-heading">
+        <h1>Cyber Security Tools</h1>
+        <p>Explore smart tools to understand and improve your online safety.</p>
+        <div class="hero-line"></div>
+    </section>
+
+    <section class="tools-container">
+
+        <div class="tool-card">
+            <div class="feature-icon">🔗</div>
+            <span class="tool-label">TOOL 01</span>
+            <h2>Suspicious URL Checker</h2>
+            <p>Check a website address for basic suspicious warning patterns.</p>
+
+            <input
+                type="text"
+                id="urlInput"
+                placeholder="https://example.com"
+            >
+
+            <button onclick="checkURL()">🔍 Check URL</button>
+
+            <div id="urlResult" class="result"></div>
+
+            <p class="small-note">
+                Educational demo. This tool cannot confirm whether a website is safe.
+            </p>
+        </div>
+
+        <div class="tool-card">
+            <div class="feature-icon">🔐</div>
+            <span class="tool-label">TOOL 02</span>
+            <h2>Password Strength Checker</h2>
+            <p>Test a sample password to understand password strength.</p>
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter a sample password"
+            >
+
+            <button onclick="checkPassword()">🔒 Check Password</button>
+
+            <div id="passwordResult" class="result"></div>
+
+            <p class="small-note">
+                Never enter your real password. Use only a sample password.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="safety-section">
+        <h2>Stay One Step Ahead of Cyber Threats</h2>
+        <p>
+            Protect your personal information. Never share passwords,
+            OTPs or sensitive details with unknown people.
+        </p>
+        <a href="awareness.html" class="btn">Explore Cyber Awareness →</a>
+    </section>
+
+    <footer>
+        <p>© 2026 CyberShield | Cyber Security Awareness Project</p>
+        <p>Educational Project | Stay Safe Online 🛡️</p>
+    </footer>
+
+</body>
+</html>
